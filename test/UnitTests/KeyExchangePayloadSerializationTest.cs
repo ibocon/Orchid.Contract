@@ -17,7 +17,7 @@ public sealed class KeyExchangePayloadSerializationTest
         // Given
         byte[] publicKey = new byte[65];
         RandomNumberGenerator.Fill(publicKey);
-        KeyExchangePayload original = new KeyExchangePayload(
+        KeyExchangePayload original = new(
             Guid.NewGuid(),
             publicKey,
             "ECDH-P256",

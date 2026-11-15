@@ -11,7 +11,7 @@ public sealed class EncryptedPayloadSerializationTest
     public void EncryptedPayloadShouldSerializeAndDeserializeDeterministically()
     {
         // Given
-        EncryptedPayload original = new EncryptedPayload(
+        EncryptedPayload original = new(
             Guid.NewGuid(),
             [1, 2, 3, 4],
             [5, 6, 7],
@@ -32,7 +32,7 @@ public sealed class EncryptedPayloadSerializationTest
     public void EncryptedPayloadWithEmptyBytesShouldPreserveEmptyArrays()
     {
         // Given
-        EncryptedPayload emptyPayload = new EncryptedPayload(
+        EncryptedPayload emptyPayload = new(
             Guid.NewGuid(),
             [],
             [],
